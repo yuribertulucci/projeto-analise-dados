@@ -1,0 +1,1 @@
+## Insira nesta pasta o arquivo `yearly_deforestation.dbf`
