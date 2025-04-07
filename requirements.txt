@@ -3,3 +3,4 @@ seaborn~=0.13.2
 matplotlib~=3.10.1
 simpledbf~=0.2.6
 pandas
+scikit-learn~=1.6.1
